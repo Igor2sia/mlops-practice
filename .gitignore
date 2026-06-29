@@ -4,9 +4,8 @@ __pycache__/
 .env
 # Jupyter notebooks
 .ipynb_checkpoints/
-# Игнорируем данные и модели (их будет версионировать DVC в следующих
-работах)
-/data/*
-/models/*
-!/data/.keep
-!/models/.keep
+# Игнорируем данные и модели (их будет версионировать DVC в следующих работах)
+.data/
+.models/
+.data/.keep/
+.models/.keep/
